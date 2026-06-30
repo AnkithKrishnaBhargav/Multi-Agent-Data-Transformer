@@ -1,0 +1,19 @@
+{
+  "_note": "A run manifest: tells the pipeline which source files belong to one candidate. The same person appears in all three with deliberate conflicts (name Alexander vs Alex, two different emails, skills via alias 'JS').",
+  "candidate_label": "alex_johnson",
+  "sources": [
+    {
+      "type": "ats",
+      "path": "ats_alex_johnson.json"
+    },
+    {
+      "type": "github",
+      "username": "alexjohnson",
+      "cache": "github_alexjohnson.json"
+    },
+    {
+      "type": "recruiter_notes",
+      "path": "notes_alex_johnson.txt"
+    }
+  ]
+}

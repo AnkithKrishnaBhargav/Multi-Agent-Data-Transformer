@@ -1,0 +1,70 @@
+{
+  "candidate_id": "cand_82bbc5b2ef7137d3",
+  "full_name": "Alexander Johnson",
+  "headline": "Senior Backend Engineer",
+  "years_experience": 8.0,
+  "skills": [
+    {
+      "name": "Python",
+      "confidence": 0.972,
+      "sources": [
+        "ats",
+        "github",
+        "recruiter_notes"
+      ]
+    },
+    {
+      "name": "AWS",
+      "confidence": 0.9,
+      "sources": [
+        "ats"
+      ]
+    },
+    {
+      "name": "Django",
+      "confidence": 0.9,
+      "sources": [
+        "ats"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "confidence": 0.9,
+      "sources": [
+        "ats"
+      ]
+    },
+    {
+      "name": "PostgreSQL",
+      "confidence": 0.9,
+      "sources": [
+        "ats"
+      ]
+    },
+    {
+      "name": "Go",
+      "confidence": 0.72,
+      "sources": [
+        "github",
+        "recruiter_notes"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Acme Corp",
+      "title": "Senior Backend Engineer",
+      "start": "2021-03",
+      "end": "present",
+      "summary": null
+    },
+    {
+      "company": "Globex",
+      "title": "Backend Engineer",
+      "start": "2018-06",
+      "end": "2021-02",
+      "summary": null
+    }
+  ],
+  "overall_confidence": 0.8378
+}

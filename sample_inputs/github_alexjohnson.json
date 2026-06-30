@@ -1,0 +1,36 @@
+{
+  "_note": "Cached GitHub API response so the pipeline/tests run offline. Shape mirrors GET /users/{user} plus a trimmed /users/{user}/repos.",
+  "user": {
+    "login": "alexjohnson",
+    "name": "Alex Johnson",
+    "company": "@acme",
+    "blog": "https://alexj.dev",
+    "location": "San Francisco, CA",
+    "bio": "Backend engineer. Python & Go. Building reliable distributed systems.",
+    "html_url": "https://github.com/alexjohnson",
+    "public_repos": 3
+  },
+  "repos": [
+    {
+      "name": "distributed-queue",
+      "language": "Go",
+      "stargazers_count": 142,
+      "fork": false,
+      "description": "A small distributed task queue."
+    },
+    {
+      "name": "py-utils",
+      "language": "Python",
+      "stargazers_count": 27,
+      "fork": false,
+      "description": "Assorted Python helpers."
+    },
+    {
+      "name": "k8s-playground",
+      "language": "Python",
+      "stargazers_count": 9,
+      "fork": true,
+      "description": "Kubernetes experiments."
+    }
+  ]
+}

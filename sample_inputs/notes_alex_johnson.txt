@@ -1,0 +1,9 @@
+Call notes - Alex Johnson (2026-05-12)
+
+Strong candidate, ~8 years experience overall. Currently a backend lead at Acme.
+Reachable at alex.j@gmail.com or 415-555-0132. Based in the SF Bay Area.
+Deep experience with Python, Go, and Kubernetes; also dabbles in ML.
+Open to staff-level roles. Notice period ~1 month.
+
+LinkedIn: https://linkedin.com/in/alexjohnson
+Portfolio: https://alexj.dev

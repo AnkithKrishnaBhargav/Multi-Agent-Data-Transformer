@@ -1,0 +1,24 @@
+{
+  "candidate_id": "cand_82bbc5b2ef7137d3",
+  "full_name": "Alexander Johnson",
+  "emails": [
+    "alex.johnson@example.com",
+    "alex.j@gmail.com"
+  ],
+  "phones": [
+    "+14155550132"
+  ],
+  "location": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "links": {
+    "github": "https://github.com/alexjohnson",
+    "linkedin": "https://linkedin.com/in/alexjohnson",
+    "portfolio": "https://alexj.dev",
+    "other": []
+  },
+  "headline": "Senior Backend Engineer",
+  "overall_confidence": 0.8378
+}

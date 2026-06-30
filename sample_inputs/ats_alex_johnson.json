@@ -1,0 +1,38 @@
+{
+  "applicant": {
+    "applicantId": "ATS-99213",
+    "fullName": "Alexander Johnson",
+    "contact": {
+      "emailAddress": "alex.johnson@example.com",
+      "mobile": "(415) 555-0132"
+    },
+    "currentEmployer": "Acme Corp",
+    "jobTitle": "Senior Backend Engineer",
+    "locationCity": "San Francisco",
+    "locationState": "CA",
+    "locationCountry": "United States",
+    "skills": ["Python", "Django", "PostgreSQL", "AWS", "JS"],
+    "workHistory": [
+      {
+        "employer": "Acme Corp",
+        "position": "Senior Backend Engineer",
+        "startDate": "2021-03",
+        "endDate": "present"
+      },
+      {
+        "employer": "Globex",
+        "position": "Backend Engineer",
+        "startDate": "2018-06",
+        "endDate": "2021-02"
+      }
+    ],
+    "education": [
+      {
+        "school": "UC Berkeley",
+        "degreeName": "B.S.",
+        "major": "Computer Science",
+        "gradYear": 2018
+      }
+    ]
+  }
+}

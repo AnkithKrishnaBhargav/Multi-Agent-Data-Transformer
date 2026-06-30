@@ -1,0 +1,314 @@
+{
+  "candidate_id": "cand_82bbc5b2ef7137d3",
+  "full_name": "Alexander Johnson",
+  "emails": [
+    "alex.johnson@example.com",
+    "alex.j@gmail.com"
+  ],
+  "phones": [
+    "+14155550132"
+  ],
+  "location": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "links": {
+    "github": "https://github.com/alexjohnson",
+    "linkedin": "https://linkedin.com/in/alexjohnson",
+    "portfolio": "https://alexj.dev",
+    "other": []
+  },
+  "headline": "Senior Backend Engineer",
+  "years_experience": 8.0,
+  "skills": [
+    {
+      "name": "Python",
+      "confidence": 0.972,
+      "sources": [
+        "ats",
+        "github",
+        "recruiter_notes"
+      ]
+    },
+    {
+      "name": "AWS",
+      "confidence": 0.9,
+      "sources": [
+        "ats"
+      ]
+    },
+    {
+      "name": "Django",
+      "confidence": 0.9,
+      "sources": [
+        "ats"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "confidence": 0.9,
+      "sources": [
+        "ats"
+      ]
+    },
+    {
+      "name": "PostgreSQL",
+      "confidence": 0.9,
+      "sources": [
+        "ats"
+      ]
+    },
+    {
+      "name": "Go",
+      "confidence": 0.72,
+      "sources": [
+        "github",
+        "recruiter_notes"
+      ]
+    },
+    {
+      "name": "Kubernetes",
+      "confidence": 0.3,
+      "sources": [
+        "recruiter_notes"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Acme Corp",
+      "title": "Senior Backend Engineer",
+      "start": "2021-03",
+      "end": "present",
+      "summary": null
+    },
+    {
+      "company": "Globex",
+      "title": "Backend Engineer",
+      "start": "2018-06",
+      "end": "2021-02",
+      "summary": null
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "degree": "B.S.",
+      "field": "Computer Science",
+      "end_year": 2018
+    }
+  ],
+  "overall_confidence": 0.8378,
+  "provenance": [
+    {
+      "field": "full_name",
+      "source": "ats",
+      "method": "direct_field",
+      "value": "Alexander Johnson"
+    },
+    {
+      "field": "headline",
+      "source": "ats",
+      "method": "direct_field",
+      "value": "Senior Backend Engineer"
+    },
+    {
+      "field": "years_experience",
+      "source": "ats",
+      "method": "inference",
+      "value": 8.0
+    },
+    {
+      "field": "years_experience",
+      "source": "recruiter_notes",
+      "method": "regex",
+      "value": 8.0
+    },
+    {
+      "field": "emails",
+      "source": "ats",
+      "method": "direct_field",
+      "value": "alex.johnson@example.com"
+    },
+    {
+      "field": "emails",
+      "source": "recruiter_notes",
+      "method": "regex",
+      "value": "alex.j@gmail.com"
+    },
+    {
+      "field": "phones",
+      "source": "ats",
+      "method": "direct_field",
+      "value": "+14155550132"
+    },
+    {
+      "field": "phones",
+      "source": "recruiter_notes",
+      "method": "regex",
+      "value": "+14155550132"
+    },
+    {
+      "field": "location.city",
+      "source": "ats",
+      "method": "direct_field",
+      "value": "San Francisco"
+    },
+    {
+      "field": "location.city",
+      "source": "github",
+      "method": "api",
+      "value": "San Francisco"
+    },
+    {
+      "field": "location.region",
+      "source": "ats",
+      "method": "direct_field",
+      "value": "CA"
+    },
+    {
+      "field": "location.region",
+      "source": "github",
+      "method": "api",
+      "value": "CA"
+    },
+    {
+      "field": "location.country",
+      "source": "ats",
+      "method": "direct_field",
+      "value": "US"
+    },
+    {
+      "field": "links.github",
+      "source": "github",
+      "method": "api",
+      "value": "https://github.com/alexjohnson"
+    },
+    {
+      "field": "links.linkedin",
+      "source": "recruiter_notes",
+      "method": "regex",
+      "value": "https://linkedin.com/in/alexjohnson"
+    },
+    {
+      "field": "links.portfolio",
+      "source": "github",
+      "method": "heuristic",
+      "value": "https://alexj.dev"
+    },
+    {
+      "field": "links.portfolio",
+      "source": "recruiter_notes",
+      "method": "regex",
+      "value": "https://alexj.dev"
+    },
+    {
+      "field": "skills",
+      "source": "ats",
+      "method": "direct_field",
+      "value": "Python"
+    },
+    {
+      "field": "skills",
+      "source": "ats",
+      "method": "direct_field",
+      "value": "Django"
+    },
+    {
+      "field": "skills",
+      "source": "ats",
+      "method": "direct_field",
+      "value": "PostgreSQL"
+    },
+    {
+      "field": "skills",
+      "source": "ats",
+      "method": "direct_field",
+      "value": "AWS"
+    },
+    {
+      "field": "skills",
+      "source": "ats",
+      "method": "direct_field",
+      "value": "JavaScript"
+    },
+    {
+      "field": "skills",
+      "source": "github",
+      "method": "inference",
+      "value": "Go"
+    },
+    {
+      "field": "skills",
+      "source": "github",
+      "method": "inference",
+      "value": "Python"
+    },
+    {
+      "field": "skills",
+      "source": "recruiter_notes",
+      "method": "heuristic",
+      "value": "Python"
+    },
+    {
+      "field": "skills",
+      "source": "recruiter_notes",
+      "method": "heuristic",
+      "value": "Go"
+    },
+    {
+      "field": "skills",
+      "source": "recruiter_notes",
+      "method": "heuristic",
+      "value": "Kubernetes"
+    },
+    {
+      "field": "experience",
+      "source": "ats",
+      "method": "direct_field",
+      "value": {
+        "company": "Acme Corp",
+        "title": "Senior Backend Engineer",
+        "start": "2021-03",
+        "end": "present",
+        "summary": null
+      }
+    },
+    {
+      "field": "experience",
+      "source": "ats",
+      "method": "direct_field",
+      "value": {
+        "company": "Globex",
+        "title": "Backend Engineer",
+        "start": "2018-06",
+        "end": "2021-02",
+        "summary": null
+      }
+    },
+    {
+      "field": "experience",
+      "source": "recruiter_notes",
+      "method": "heuristic",
+      "value": {
+        "company": "Acme",
+        "title": null,
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    },
+    {
+      "field": "education",
+      "source": "ats",
+      "method": "direct_field",
+      "value": {
+        "institution": "UC Berkeley",
+        "degree": "B.S.",
+        "field": "Computer Science",
+        "end_year": 2018
+      }
+    }
+  ]
+}

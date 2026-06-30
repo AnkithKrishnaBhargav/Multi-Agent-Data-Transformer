@@ -1,0 +1,14 @@
+# Runtime dependencies for the candidate transformer.
+# Pinned to recent stable releases; the core pipeline is mostly stdlib.
+
+# HTTP client for the GitHub profile API (unstructured source).
+requests==2.32.3
+
+# Phone number parsing / E.164 normalization.
+phonenumbers==8.13.45
+
+# JSON Schema validation of the projected output.
+jsonschema==4.23.0
+
+# --- Dev / tests (not needed at runtime) ---
+pytest==8.3.3

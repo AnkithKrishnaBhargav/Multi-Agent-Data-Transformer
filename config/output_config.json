@@ -1,0 +1,57 @@
+{
+  "active": "default",
+  "configs": {
+    "default": {
+      "description": "Full canonical profile with provenance and confidence.",
+      "fields": [
+        "candidate_id",
+        "full_name",
+        "emails",
+        "phones",
+        "location",
+        "links",
+        "headline",
+        "years_experience",
+        "skills",
+        "experience",
+        "education",
+        "provenance",
+        "overall_confidence"
+      ],
+      "include_provenance": true,
+      "min_skill_confidence": 0.0,
+      "min_overall_confidence": 0.0
+    },
+    "contact_card": {
+      "description": "Lean contact-only view; drops history, skills, and provenance.",
+      "fields": [
+        "candidate_id",
+        "full_name",
+        "emails",
+        "phones",
+        "location",
+        "links",
+        "headline",
+        "overall_confidence"
+      ],
+      "include_provenance": false,
+      "min_skill_confidence": 0.0,
+      "min_overall_confidence": 0.0
+    },
+    "high_confidence_skills": {
+      "description": "Profile focused on vetted skills; only keeps skills above threshold.",
+      "fields": [
+        "candidate_id",
+        "full_name",
+        "headline",
+        "years_experience",
+        "skills",
+        "experience",
+        "overall_confidence"
+      ],
+      "include_provenance": false,
+      "min_skill_confidence": 0.6,
+      "min_overall_confidence": 0.0
+    }
+  }
+}
